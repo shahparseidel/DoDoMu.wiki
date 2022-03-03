@@ -11,4 +11,4 @@ Refugees and help providers will have 2 different headlines.
 #2 I can provide is for help providers.  
 
 
-<img width="215" alt="image" src="https://user-images.githubusercontent.com/100800424/156620778-2cf1ec9b-22fb-4c9d-96bf-934500b9bfdf.png">
+<img width="218" alt="image" src="https://user-images.githubusercontent.com/100800424/156624266-80509e3c-295f-4f03-849b-98af776d9ab1.png">
