@@ -10,7 +10,7 @@ Refugees and help providers will have 2 different headlines.
 #2 I can provide is for help providers.  
 
 
-<img width="215" alt="image" src="https://user-images.githubusercontent.com/100800424/156615919-9cd6b50f-827c-4205-896c-b86816d9f9ed.png">
+<img width="246" alt="image" src="https://user-images.githubusercontent.com/100800424/156624479-e12b7693-f3ad-4b92-a4c1-d068d73c0518.png">
 
 This page needs much more work. All this items need to be sorted and listed in a right way.
 Content is not final yet. 
