@@ -33,12 +33,38 @@ In the very first time of opening the App this is the first landing page which a
 There are 2 type of users.
 
 ### #1: Refugee from Ukrain who is looking for help: 
+*** Contents are not final
 
 <img width="179" alt="image" src="https://user-images.githubusercontent.com/100800424/156614033-164ac019-0319-42c9-8e67-87b3679aec11.png">
 
+* Full Name
+* Login by ( ??? telegram, Instagram, Facebook, tiktok, email) ==> not finalized yet
+* Mobile number
+* Do you have family member with you?
+  * Yes
+  * No
+* Info of family member
+* Do you like to get connected a dedicated sponsor?
+* Location ==> Address or google map
+* Do you like to have a dedicated helper?
+* Picture
+
+
 ### #2: The help provider is a Person or Organization in safe country (Poland, Romania, Moldova, Germany, ...) who is willing to help:
+*** Contents are not final
 
 <img width="179" alt="image" src="https://user-images.githubusercontent.com/100800424/156614303-47f3bf32-af59-4f4c-b1b8-dbf5e01f38b8.png">
+
+* Full Name
+* Name of company or organization
+* Login by ( ??? telegram, Instagram, Facebook, tiktok, email) ==> not finalized yet
+* Mobile number
+* Which sort of service you are willing to provide?  List to choose
+* Do you like to invite your friends to join? fill a form for contact and send invite
+* Do you want to be a dedicated helper?
+* Location ==> Address or google map
+* Picture
+
 
 *** Contents are not final
 
