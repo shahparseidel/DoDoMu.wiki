@@ -11,11 +11,13 @@ https://mariadb.org/
 
 ### FRONTEND : REACT BOOTSTRAP 
 
+With React Bootstrap we ensure that the application can run on all devices - including the fixed desktop PCs of help organizations and all kind of mobile phones available. 
+
 https://react-bootstrap.github.io/ 
 
 ### FRONTEND #2 - next steps
 
-To allow for fast migration to native apps it is considered to implement native frontends with REACT Native - but only after the base functionality is released with React Bootstrap.
+To allow for fast migration to native apps it is considered to implement native frontends with REACT Native - but only after the base functionality is released with React Bootstrap. However, in case of time available - someone can start to implement a native app using the open interface specification already today. 
 
 https://reactnative.dev/
 
