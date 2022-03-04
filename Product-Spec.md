@@ -186,7 +186,7 @@ Refugees and help providers will have 2 different pages.
 
 ### #1 This is an example of Notifications that refugee would see:
 
-<img width="216" alt="image" src="https://user-images.githubusercontent.com/100800424/156808461-8c092cb0-4aca-4d7e-b009-be0d32021def.png">
+<img width="245" alt="image" src="https://user-images.githubusercontent.com/100800424/156815057-4a78e31c-7d52-4ac4-bc17-3799228fcd59.png">
 
 here are some examples:
 -----------------
@@ -197,6 +197,8 @@ here are some examples:
 -----------------
 **Help Request:**
 * There are 2 help offers for blanket.  ==> Check
+   * 0.3 k away--> There is a help provider for blanket.
+   * 1.9 k away--> There is a help provider for blanket.
 * There are 5 providers for kids toys.  ==> Check
 * There is a social event by church nearby.  ==> Check
 * 20 new people are here to help with kids schooling.  ==> Check
