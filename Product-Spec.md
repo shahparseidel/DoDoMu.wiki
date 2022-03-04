@@ -186,30 +186,55 @@ Refugees and help providers will have 2 different pages.
 
 ### #1 This is an example of Notifications that refugee would see:
 
-<img width="197" alt="image" src="https://user-images.githubusercontent.com/100800424/156793936-3947e727-741f-437c-8613-feac258ad666.png">
+<img width="216" alt="image" src="https://user-images.githubusercontent.com/100800424/156808461-8c092cb0-4aca-4d7e-b009-be0d32021def.png">
 
 here are some examples:
-**Help Request:**
-* You have 2 new updates on your help requests
-* There are new 4 childcare provider in the lists.
-* There is a social event by church nearby.
-* 20 new people are here to help with kids schooling
------------------
-**Accommodation**
-* 20 new accommodation are available
 -----------------
 **Emergency**
-* Today there are 10 Warm Food providers in your area.
-* There are 2 people ready to bring baby diapers/food as you requested.
-* There are 3 house doctor who are ready to come and help you now .
+* Today there are 10 Warm Food providers in your area.  ==> Check
+* There are 2 help providers for baby diapers.
+* There are 3 doctors who are ready to come and help you now.  ==> Check
+-----------------
+**Help Request:**
+* There are 2 help offers for blanket.  ==> Check
+* There are 5 providers for kids toys.  ==> Check
+* There is a social event by church nearby.  ==> Check
+* 20 new people are here to help with kids schooling.  ==> Check
+-----------------
+**Accommodation**
+* 20 new accommodation are available.  ==> Check
 -----------------
 **Usefule Links:**
-* New update are available
+* New update are available.  ==> Check
 
 
 ### #2 This is an example of Notifications that a help provider would see:
 
-<img width="194" alt="image" src="https://user-images.githubusercontent.com/100800424/156794625-9fedef2a-783b-41eb-bc7a-f1b8fdc376d2.png">
+<img width="244" alt="image" src="https://user-images.githubusercontent.com/100800424/156814158-3a46b3b3-8ab3-492c-a438-165f6ef04ad5.png">
+here are some examples:
+-----------------
+**Emergency**
+* **+** There are 100 help requests for warm food.  ==> Check
+* There is a need for transport by car.  ==> Check 
+* + There are 3 help request for baby milk.   
+   * 1.2 k away--> There is a help request for baby milk.  ==> Check  
+   * 0.4 k away--> There is a help request for baby milk.  ==> Check  
+   * 3.1 k away--> There is a help request for baby milk.  ==> Check  
+-----------------
+**Help Request:**
+* There are new help request for Hair cut.  ==> Check
+* There are 2 need for home schooling for teenage kids.  ==> Check
+    * 0.6 k away--> There is a need for home schooling for teenage kids.  ==> Check
+    * 1.7 k away--> There is a need for home schooling for teenage kids.  ==> Check
+* There is help request for women Doctor.  ==> Check
+* There are 5 help requests for finding job.  ==> Check
+-----------------
+**Accommodation**
+* 50 new request for housing in your area.  ==> Check
+-----------------
+**Usefule Links:**
+* New update are available.  ==> Check
+
 
 Content is not final yet!
 
