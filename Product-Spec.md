@@ -185,7 +185,7 @@ Refugees and help providers will have 2 different pages.
 
 ### #1 This is an example of Notifications that refugee would see:
 
-<img width="245" alt="image" src="https://user-images.githubusercontent.com/100800424/156815057-4a78e31c-7d52-4ac4-bc17-3799228fcd59.png">
+<img width="217" alt="image" src="https://user-images.githubusercontent.com/100800424/156843992-da59a1ac-b166-47c4-9311-3577b3ba70fc.png">
 
 here are some examples:
 -----------------
