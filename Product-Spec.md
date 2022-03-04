@@ -187,6 +187,11 @@ Refugees and help providers will have 2 different pages.
 
 <img width="217" alt="image" src="https://user-images.githubusercontent.com/100800424/156843992-da59a1ac-b166-47c4-9311-3577b3ba70fc.png">
 
+After clicking on the selected offer then it goes to the offer page:
+
+<img width="217" alt="image" src="https://user-images.githubusercontent.com/100800424/156847193-efc1d709-758c-431c-9c8a-6b0d87cc7e21.png">
+
+
 here are some examples:
 -----------------
 **Emergency**
@@ -212,6 +217,11 @@ here are some examples:
 ### #2 This is an example of Notifications that a help provider would see:
 
 <img width="217" alt="image" src="https://user-images.githubusercontent.com/100800424/156844711-85e10539-c80e-47e0-869c-f8b72fc853fb.png">
+
+After clicking on the selected relevant help request then it goes to the offer page:
+
+<img width="215" alt="image" src="https://user-images.githubusercontent.com/100800424/156847319-44fc9ea9-ddc2-492c-8d35-ffb55ba63156.png">
+
 
 here are some examples:
 -----------------
