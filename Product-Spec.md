@@ -220,7 +220,7 @@ here are some examples:
 
 After clicking on the selected relevant help request then it goes to the offer page:
 
-<img width="215" alt="image" src="https://user-images.githubusercontent.com/100800424/156847319-44fc9ea9-ddc2-492c-8d35-ffb55ba63156.png">
+<img width="218" alt="image" src="https://user-images.githubusercontent.com/100800424/156851426-9aff1259-c861-4213-82f4-140c84be9487.png">
 
 
 here are some examples:
