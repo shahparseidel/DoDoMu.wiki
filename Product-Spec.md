@@ -206,6 +206,18 @@ Content is not final yet!
 
 # 011_Profile
 
+This page shows the user profile details. 
+
+<img width="218" alt="image" src="https://user-images.githubusercontent.com/100800424/156740483-08fb426a-20e6-4ac6-b4bc-c033a8db091b.png">
+
+* Name
+* Contact details
+* Info of family member
+* Location (share live location)
+* Privacy setting
+
+Content is not final yet!
+
 
 
 
