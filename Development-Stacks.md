@@ -5,6 +5,7 @@ For this purpose I would like to propose using React Bootstrap as initial fronte
 ### BACKEND : DJANGO + MARIADB 
 
 https://www.djangoproject.com/
+https://mariadb.org/
 
 Django will be combined with MariaDB as sql server to allow for scalability later 
 
@@ -14,6 +15,8 @@ https://react-bootstrap.github.io/
 
 ### FRONTEND #2 - next steps
 
-To allow for fast migration to native apps it is considered to implement native frontends with REACT Native - but only after the base functionality is released with React Bootstrap
+To allow for fast migration to native apps it is considered to implement native frontends with REACT Native - but only after the base functionality is released with React Bootstrap.
+https://reactnative.dev/
+
 
  
