@@ -3,9 +3,9 @@ List:
 * 001_Landing Page
 * 002_Login
 * 003_Overal Look
-* 004_Help Provider
-* 005_Accommodation Provider
-* 006_Donation
+* 004_Help Request / Provider
+* 005_Accommodation Request / Provider
+* 006_Emergency
 * 007_Usefull Links
 * 008_Notifications
 * 009_Message
@@ -81,7 +81,7 @@ There are 2 type of users.
 
 
 ***
-> # 004_Help Provider page:
+> # 004_Help Request / Help Provider:
 Content is not final!
 
 Here is the page that help provider defines which help / services can provide and also refugees will look for the helps and services they need.
@@ -94,9 +94,12 @@ Refugees and help providers will have 2 different headlines.
 
 #1 I need is for Refugees.
 
+<img width="196" alt="image" src="https://user-images.githubusercontent.com/100800424/156791056-19437ae2-19d3-4f47-a6d2-8883904650bd.png">
+
+
 #2 I can provide is for help providers.  
 
-<img width="246" alt="image" src="https://user-images.githubusercontent.com/100800424/156624479-e12b7693-f3ad-4b92-a4c1-d068d73c0518.png">
+<img width="196" alt="image" src="https://user-images.githubusercontent.com/100800424/156791141-2e4bdb7a-f60f-422f-9f83-49060526b3b3.png">
 
 * Place to stay
 * Child Care, baby stuff, toys
