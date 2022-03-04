@@ -211,7 +211,7 @@ here are some examples:
 
 ### #2 This is an example of Notifications that a help provider would see:
 
-<img width="244" alt="image" src="https://user-images.githubusercontent.com/100800424/156814158-3a46b3b3-8ab3-492c-a438-165f6ef04ad5.png">
+<img width="217" alt="image" src="https://user-images.githubusercontent.com/100800424/156844711-85e10539-c80e-47e0-869c-f8b72fc853fb.png">
 
 here are some examples:
 -----------------
