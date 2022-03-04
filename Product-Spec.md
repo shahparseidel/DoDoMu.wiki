@@ -211,12 +211,13 @@ here are some examples:
 ### #2 This is an example of Notifications that a help provider would see:
 
 <img width="244" alt="image" src="https://user-images.githubusercontent.com/100800424/156814158-3a46b3b3-8ab3-492c-a438-165f6ef04ad5.png">
+
 here are some examples:
 -----------------
 **Emergency**
-* **+** There are 100 help requests for warm food.  ==> Check
+* There are 100 help requests for warm food.  ==> Check
 * There is a need for transport by car.  ==> Check 
-* + There are 3 help request for baby milk.   
+* There are 3 help request for baby milk.   
    * 1.2 k away--> There is a help request for baby milk.  ==> Check  
    * 0.4 k away--> There is a help request for baby milk.  ==> Check  
    * 3.1 k away--> There is a help request for baby milk.  ==> Check  
