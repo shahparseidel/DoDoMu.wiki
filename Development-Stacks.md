@@ -1,6 +1,8 @@
 The main goal is to create a working solution within a few days. With this goal we should not waste time on implementing native apps in the beginning but start with a simple mobile first javascript frontend (possible to run on all mobile phones) and later add the native frontends as well. 
 For this purpose I would like to propose using React Bootstrap as initial frontend and implement the backend with Django. 
 
+Please join the development slack channel here: https://join.slack.com/t/dodomuworkspace/shared_invite/zt-14w0gsfz5-8FU54n3NMNe9I4vbzPUH_g
+
 ### BACKEND : DJANGO + MARIADB 
 
 Django will be combined with MariaDB as sql server to allow for scalability later 
