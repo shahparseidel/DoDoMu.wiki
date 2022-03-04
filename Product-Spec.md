@@ -145,7 +145,7 @@ Refugees and help providers will have 2 different headlines.
 > # 006_Emergency
 
 
-Here is the page that help provider defines which help / services can provide and also refugees will look for the helps and services they need.
+If there are some urgent needs e.g. baby milk, pain killer, warm food,… which need immediate action and can’t wait users can use this page.
 
 Refugees and help providers will have 2 different headlines. 
 
