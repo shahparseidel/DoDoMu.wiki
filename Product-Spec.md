@@ -74,7 +74,7 @@ There are 2 type of users.
 
 > # 003_Overal Look of the App
 
-<img width="215" alt="image" src="https://user-images.githubusercontent.com/100800424/156615680-134517de-4c16-49a8-9a54-ac51341584cd.png">
+<img width="197" alt="image" src="https://user-images.githubusercontent.com/100800424/156835332-9934cf8f-67fd-4bab-b9b5-29e8248ffbce.png">
 
 
 ### ==> To have a quick feeling on how the app works please see the page: 008_Notifications
@@ -136,11 +136,10 @@ Refugees and help providers will have 2 different headlines.
 
 #1 I need is for Refugees.
 
-#2 I can provide is for help providers.  
+#2 I can provide is for help providers. 
+ 
 
-
-<img width="218" alt="image" src="https://user-images.githubusercontent.com/100800424/156624266-80509e3c-295f-4f03-849b-98af776d9ab1.png">
-
+<img width="195" alt="image" src="https://user-images.githubusercontent.com/100800424/156835666-202604ec-3f69-43eb-b318-4809db038454.png">
 
 
 ***
@@ -166,8 +165,7 @@ Content is not final yet!
 
 As there are many governmental organizations and NGOs who are working to provide help to refugees here we will share link to their websites to also have all of them consolidated in one place. 
 
-
-<img width="244" alt="image" src="https://user-images.githubusercontent.com/100800424/156625509-1388db10-3e2a-460e-8f5d-f11e6ece8555.png">
+<img width="196" alt="image" src="https://user-images.githubusercontent.com/100800424/156835767-a4c91fae-7ba8-4bcd-92c1-af677f20599c.png">
 
 Content is not final yet!
 
@@ -258,7 +256,7 @@ Content is not final yet!
 
 This page shows the user profile details. 
 
-<img width="218" alt="image" src="https://user-images.githubusercontent.com/100800424/156740483-08fb426a-20e6-4ac6-b4bc-c033a8db091b.png">
+<img width="197" alt="image" src="https://user-images.githubusercontent.com/100800424/156835220-7214aeca-0299-4315-9487-5e931567861b.png">
 
 * Name
 * Contact details
