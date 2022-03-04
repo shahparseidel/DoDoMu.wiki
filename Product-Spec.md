@@ -186,11 +186,30 @@ Refugees and help providers will have 2 different pages.
 
 ### #1 This is an example of Notifications that refugee would see:
 
-<img width="216" alt="image" src="https://user-images.githubusercontent.com/100800424/156626965-8110c3d3-972e-454c-bdb5-8754e516bcd9.png">
+<img width="197" alt="image" src="https://user-images.githubusercontent.com/100800424/156793936-3947e727-741f-437c-8613-feac258ad666.png">
+
+here are some examples:
+**Help Request:**
+* You have 2 new updates on your help requests
+* There are new 4 childcare provider in the lists.
+* There is a social event by church nearby.
+* 20 new people are here to help with kids schooling
+-----------------
+**Accommodation**
+* 20 new accommodation are available
+-----------------
+**Emergency**
+* Today there are 10 Warm Food providers in your area.
+* There are 2 people ready to bring baby diapers/food as you requested.
+* There are 3 house doctor who are ready to come and help you now .
+-----------------
+**Usefule Links:**
+* New update are available
+
 
 ### #2 This is an example of Notifications that a help provider would see:
 
-<img width="216" alt="image" src="https://user-images.githubusercontent.com/100800424/156627001-251d7099-c9c1-4a72-807a-3a499e182460.png">
+<img width="194" alt="image" src="https://user-images.githubusercontent.com/100800424/156794625-9fedef2a-783b-41eb-bc7a-f1b8fdc376d2.png">
 
 Content is not final yet!
 
