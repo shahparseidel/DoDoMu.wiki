@@ -16,6 +16,8 @@ With React Bootstrap we ensure that the application can run on all devices - inc
 
 * https://react-bootstrap.github.io/ 
 
+![FrontEnd_File_Structure](https://user-images.githubusercontent.com/98750620/156888646-4ed16090-ef73-4a70-be4b-e4b9088703b0.png)
+
 ### FRONTEND #2 - next steps
 
 To allow for fast migration to native apps it is considered to implement native frontends with REACT Native - but only after the base functionality is released with React Bootstrap. However, in case of time available - someone can start to implement a native app using the open interface specification already today(4th march). 
