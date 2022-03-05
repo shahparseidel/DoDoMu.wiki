@@ -71,7 +71,7 @@ There are 2 type of users.
 
 > # 003_Overal Look of the App
 
-<img width="197" alt="image" src="https://user-images.githubusercontent.com/100800424/156835332-9934cf8f-67fd-4bab-b9b5-29e8248ffbce.png">
+<img width="216" alt="image" src="https://user-images.githubusercontent.com/100800424/156892606-7cc6e30a-68be-4cba-bddf-3685fa75b647.png">
 
 
 ### ==> To have a quick feeling on how the app works please see the page: 008_Notifications
@@ -92,7 +92,7 @@ Refugees and help providers will have 2 different pages.
 
 ### #1 This is an example of Notifications that refugee would see:
 
-<img width="217" alt="image" src="https://user-images.githubusercontent.com/100800424/156843992-da59a1ac-b166-47c4-9311-3577b3ba70fc.png">
+<img width="217" alt="image" src="https://user-images.githubusercontent.com/100800424/156892637-c31f3200-1e8f-4d65-9334-c6c5c59d9391.png">
 
 After clicking on the selected offer then it goes to the offer page:
 
@@ -123,7 +123,7 @@ here are some examples:
 
 ### #2 This is an example of Notifications that a help provider would see:
 
-<img width="217" alt="image" src="https://user-images.githubusercontent.com/100800424/156844711-85e10539-c80e-47e0-869c-f8b72fc853fb.png">
+<img width="218" alt="image" src="https://user-images.githubusercontent.com/100800424/156892656-b3d282cf-ec1a-4305-8d54-9e1234503140.png">
 
 After clicking on the selected relevant help request then it goes to the offer page:
 
@@ -162,6 +162,8 @@ Content is not final yet!
 > # 005_Open Items:
 
 Content is not final!
+<img width="215" alt="image" src="https://user-images.githubusercontent.com/100800424/156900949-689c5f74-7398-40a9-a70b-e9b5c0ffad4f.png">
+
 
 ***
 > # 006_Help Request / Help Provider:
@@ -177,11 +179,11 @@ Refugees and help providers will have 2 different headlines.
 
 #1 I need is for Refugees.
 
-<img width="217" alt="image" src="https://user-images.githubusercontent.com/100800424/156890513-8e7d71b0-1f4e-4135-88ca-55338a65321f.png">
+<img width="217" alt="image" src="https://user-images.githubusercontent.com/100800424/156900863-880ea290-eaba-4f50-bb59-079acef95d36.png">
 
 #2 I can provide is for help providers.  
 
-<img width="216" alt="image" src="https://user-images.githubusercontent.com/100800424/156841142-e2987f96-dbe4-4437-addb-4b456ebd989e.png">
+<img width="215" alt="image" src="https://user-images.githubusercontent.com/100800424/156900879-737e0ef6-08b0-4c7e-8d64-92b2c7a63372.png">
 
 
 * Place to stay
@@ -211,7 +213,7 @@ Refugees and help providers will have 2 different headlines.
 
 As there are many governmental organizations and NGOs who are working to provide help to refugees here we will share link to their websites to also have all of them consolidated in one place. 
 
-<img width="196" alt="image" src="https://user-images.githubusercontent.com/100800424/156835767-a4c91fae-7ba8-4bcd-92c1-af677f20599c.png">
+<img width="217" alt="image" src="https://user-images.githubusercontent.com/100800424/156900915-47263a16-bd76-419a-bcd7-b8b57e73c7d2.png">
 
 Content is not final yet!
 
@@ -223,7 +225,7 @@ Content is not final yet!
 
 This page shows the user profile details. 
 
-<img width="197" alt="image" src="https://user-images.githubusercontent.com/100800424/156835220-7214aeca-0299-4315-9487-5e931567861b.png">
+<img width="215" alt="image" src="https://user-images.githubusercontent.com/100800424/156900956-1d5eb4a6-9be1-4674-aa0a-e31e6dd6a996.png">
 
 * Name
 * Contact details
