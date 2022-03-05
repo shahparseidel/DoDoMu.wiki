@@ -161,8 +161,14 @@ Content is not final yet!
 ***
 > # 005_Open Items:
 
-Content is not final!
+This page  shows an overview of all the open items. For the refugee shows if there are offer for her/his requests. She/he can view the offers also from here directly. Also there is possibility to cancel her/his old requests in case she doesn’t need them anymore.
+
 <img width="215" alt="image" src="https://user-images.githubusercontent.com/100800424/156900949-689c5f74-7398-40a9-a70b-e9b5c0ffad4f.png">
+
+For the Helper it shows if there are any requests for her offers. She/he can view the requests also from here directly. Also there is possibility to cancel her/his old offers in case she/he can’t provide that help anymore.
+
+<img width="245" alt="image" src="https://user-images.githubusercontent.com/100800424/156901204-e5e3d4c0-ce16-4252-9e7b-e5a2e2106306.png">
+
 
 
 ***
