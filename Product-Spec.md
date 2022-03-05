@@ -167,8 +167,7 @@ This page  shows an overview of all the open items. For the refugee shows if the
 
 For the Helper it shows if there are any requests for her offers. She/he can view the requests also from here directly. Also there is possibility to cancel her/his old offers in case she/he can’t provide that help anymore.
 
-<img width="245" alt="image" src="https://user-images.githubusercontent.com/100800424/156901204-e5e3d4c0-ce16-4252-9e7b-e5a2e2106306.png">
-
+<img width="244" alt="image" src="https://user-images.githubusercontent.com/100800424/156901549-a8469516-bea3-4f44-be78-a72a3d5040f1.png">
 
 
 ***
