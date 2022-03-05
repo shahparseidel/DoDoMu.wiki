@@ -3,10 +3,11 @@ List:
 * 001_Landing Page
 * 002_Login
 * 003_Overal Look
-* 004_Help Request / Provider
+* 004_Notifications
+* 005_Open Items
+* 006_Help Request / Provider
 * 007_Usefull Links
-* 008_Notifications
-* 011_Profile
+* 08_Profile
 
 
 ***
