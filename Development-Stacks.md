@@ -10,6 +10,18 @@ Django will be combined with MariaDB as sql server to allow for scalability late
 * https://www.djangoproject.com/
 * https://mariadb.org/
 
+## Database Tables 
+
+| Table       | Description | 
+|-------------|------|
+| userDetails | FamilySizeAdult, FamikySizeChild, familyDetails (text), location, genericneedsoffers (64 bit field - one bit per category), needhelp (false/true), lastTimeOnlineTS, signupTS, pictureBlob  |
+| OffersAndRequests | offer=false/true, category, details, location, urgency, pickupordelivery, maxRange, username,state (new, resolved, closed), multihumanHelp (not closed on acceptance), TS (Timestsmp) |
+| OffersAndRequestsAck |	Location, username, detailstext, TS |
+| CategoryList | Name, Id (64 Bit Field — 1 Bit per category)  |
+|Later: FriendRequests | FromUserID, ToUserID, state (new, connect), TS |
+
+
+
 ### FRONTEND : REACT BOOTSTRAP 
 
 With React Bootstrap we ensure that the application can run on all devices - including the fixed desktop PCs of help organizations and all kind of mobile phones available. 
