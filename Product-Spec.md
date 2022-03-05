@@ -4,12 +4,8 @@ List:
 * 002_Login
 * 003_Overal Look
 * 004_Help Request / Provider
-* 005_Accommodation Request / Provider
-* 006_Emergency
 * 007_Usefull Links
 * 008_Notifications
-* 009_Message
-* 010_Network
 * 011_Profile
 
 
@@ -94,8 +90,7 @@ Refugees and help providers will have 2 different headlines.
 
 #1 I need is for Refugees.
 
-<img width="217" alt="image" src="https://user-images.githubusercontent.com/100800424/156841066-a9025683-dceb-4822-8e61-43ec56d9b39e.png">
-
+<img width="217" alt="image" src="https://user-images.githubusercontent.com/100800424/156890513-8e7d71b0-1f4e-4135-88ca-55338a65321f.png">
 
 #2 I can provide is for help providers.  
 
