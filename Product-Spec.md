@@ -78,98 +78,9 @@ There are 2 type of users.
 
 
 ***
-> # 004_Help Request / Help Provider:
-Content is not final!
-
-Here is the page that help provider defines which help / services can provide and also refugees will look for the helps and services they need.
-
-_**The list should be selected individually as will be the main point of match making. --> need help from you guys what is the best way...**_  
-
-Content is not final yet. 
-
-Refugees and help providers will have 2 different headlines. 
-
-#1 I need is for Refugees.
-
-<img width="217" alt="image" src="https://user-images.githubusercontent.com/100800424/156890513-8e7d71b0-1f4e-4135-88ca-55338a65321f.png">
-
-#2 I can provide is for help providers.  
-
-<img width="216" alt="image" src="https://user-images.githubusercontent.com/100800424/156841142-e2987f96-dbe4-4437-addb-4b456ebd989e.png">
 
 
-* Place to stay
-* Child Care, baby stuff, toys
-* Therapist
-* Food (warm food, grocery)
-* Financial help $
-* Advice about neighborhood
-* Medical help (doctor, medicine)
-* Transport
-* Borrow Car / Bike
-* Clothing
-* Sport
-* Child activities
-* Job
-* Friend 
-* Legal advices
-* Pet , vet, pet food
-* Babysitter
-* Group Support – Emotional support
-* Church location
-
-
-
-
-***
-
-> # 005_Accommodation related topics
-
-content is not final yet!
-
-In this page people who have can accommodate refugees in their place will share the spec and refugees who need a place will fill the requirements.
-
-Refugees and help providers will have 2 different headlines. 
-
-#1 I need is for Refugees.
-
-#2 I can provide is for help providers. 
- 
-
-<img width="195" alt="image" src="https://user-images.githubusercontent.com/100800424/156835666-202604ec-3f69-43eb-b318-4809db038454.png">
-
-
-***
-
-> # 006_Emergency
-
-
-If there are some urgent needs e.g. baby milk, pain killer, warm food,… which need immediate action and can’t wait users can use this page.
-
-Refugees and help providers will have 2 different headlines. 
-
-#1 I need is for Refugees.
-
-#2 I can provide is for help providers.  
-
-
-<img width="246" alt="image" src="https://user-images.githubusercontent.com/100800424/156789540-4bc40e11-fa5f-40bd-8b1b-9839dc0c2d79.png">
-
-Content is not final yet!
-
-***
-> # 007_Usefull Links
-
-As there are many governmental organizations and NGOs who are working to provide help to refugees here we will share link to their websites to also have all of them consolidated in one place. 
-
-<img width="196" alt="image" src="https://user-images.githubusercontent.com/100800424/156835767-a4c91fae-7ba8-4bcd-92c1-af677f20599c.png">
-
-Content is not final yet!
-
-
-***
-
-> # 008_Notifications.
+> # 004_Notifications.
 
 This page is the main page of the App and will be the most used one.
 
@@ -248,18 +159,67 @@ Content is not final yet!
 
 
 ***
-# 009_Message
+> # 005_Open Items:
 
-Content is not final yet!
-***
-
-# 010_Network
-
-Content is not final yet!
+Content is not final!
 
 ***
+> # 006_Help Request / Help Provider:
+Content is not final!
 
-# 011_Profile
+Here is the page that help provider defines which help / services can provide and also refugees will look for the helps and services they need.
+
+_**The list should be selected individually as will be the main point of match making. --> need help from you guys what is the best way...**_  
+
+Content is not final yet. 
+
+Refugees and help providers will have 2 different headlines. 
+
+#1 I need is for Refugees.
+
+<img width="217" alt="image" src="https://user-images.githubusercontent.com/100800424/156890513-8e7d71b0-1f4e-4135-88ca-55338a65321f.png">
+
+#2 I can provide is for help providers.  
+
+<img width="216" alt="image" src="https://user-images.githubusercontent.com/100800424/156841142-e2987f96-dbe4-4437-addb-4b456ebd989e.png">
+
+
+* Place to stay
+* Child Care, baby stuff, toys
+* Therapist
+* Food (warm food, grocery)
+* Financial help $
+* Advice about neighborhood
+* Medical help (doctor, medicine)
+* Transport
+* Borrow Car / Bike
+* Clothing
+* Sport
+* Child activities
+* Job
+* Friend 
+* Legal advices
+* Pet , vet, pet food
+* Babysitter
+* Group Support – Emotional support
+* Church location
+
+
+
+***
+> # 007_Usefull Links
+
+As there are many governmental organizations and NGOs who are working to provide help to refugees here we will share link to their websites to also have all of them consolidated in one place. 
+
+<img width="196" alt="image" src="https://user-images.githubusercontent.com/100800424/156835767-a4c91fae-7ba8-4bcd-92c1-af677f20599c.png">
+
+Content is not final yet!
+
+
+
+***
+
+# 08_Profile
 
 This page shows the user profile details. 
 
