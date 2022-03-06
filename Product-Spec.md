@@ -92,7 +92,7 @@ Refugees and help providers will have 2 different pages.
 
 ### #1 This is an example of Notifications that refugee would see:
 
-<img width="217" alt="image" src="https://user-images.githubusercontent.com/100800424/156892637-c31f3200-1e8f-4d65-9334-c6c5c59d9391.png">
+<img width="216" alt="image" src="https://user-images.githubusercontent.com/100800424/156924654-407091fc-8915-4b02-96cb-8c7db8271c17.png">
 
 After clicking on the selected offer then it goes to the offer page:
 
@@ -123,7 +123,7 @@ here are some examples:
 
 ### #2 This is an example of Notifications that a help provider would see:
 
-<img width="218" alt="image" src="https://user-images.githubusercontent.com/100800424/156892656-b3d282cf-ec1a-4305-8d54-9e1234503140.png">
+<img width="215" alt="image" src="https://user-images.githubusercontent.com/100800424/156924698-735b0396-6fee-4a43-973a-ee9b92904619.png">
 
 After clicking on the selected relevant help request then it goes to the offer page:
 
@@ -167,8 +167,7 @@ This page  shows an overview of all the open items. For the refugee shows if the
 
 For the Helper it shows if there are any requests for her offers. She/he can view the requests also from here directly. Also there is possibility to cancel her/his old offers in case she/he can’t provide that help anymore.
 
-<img width="244" alt="image" src="https://user-images.githubusercontent.com/100800424/156901549-a8469516-bea3-4f44-be78-a72a3d5040f1.png">
-
+<img width="217" alt="image" src="https://user-images.githubusercontent.com/100800424/156924800-aef2a748-e2f5-4bec-8ffb-70f4fe5a1fe8.png">
 
 ***
 > # 006_Help Request / Help Provider:
@@ -188,7 +187,7 @@ Refugees and help providers will have 2 different headlines.
 
 #2 I can provide is for help providers.  
 
-<img width="215" alt="image" src="https://user-images.githubusercontent.com/100800424/156900879-737e0ef6-08b0-4c7e-8d64-92b2c7a63372.png">
+<img width="214" alt="image" src="https://user-images.githubusercontent.com/100800424/156924754-c072c1a2-ff77-4d61-934a-a09c321d123b.png">
 
 
 * Place to stay
