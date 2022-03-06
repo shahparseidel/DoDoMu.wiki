@@ -183,12 +183,11 @@ Refugees and help providers will have 2 different headlines.
 
 #1 I need is for Refugees.
 
-<img width="217" alt="image" src="https://user-images.githubusercontent.com/100800424/156900863-880ea290-eaba-4f50-bb59-079acef95d36.png">
+<img width="196" alt="image" src="https://user-images.githubusercontent.com/100800424/156936277-484a285d-51eb-4b66-9111-d680d9f30302.png">
 
 #2 I can provide is for help providers.  
 
-<img width="214" alt="image" src="https://user-images.githubusercontent.com/100800424/156924754-c072c1a2-ff77-4d61-934a-a09c321d123b.png">
-
+<img width="197" alt="image" src="https://user-images.githubusercontent.com/100800424/156936307-ab6c576b-d71c-49f5-b7f9-ce83268a627f.png">
 
 * Place to stay
 * Child Care, baby stuff, toys
