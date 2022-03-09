@@ -92,7 +92,7 @@ Refugees and help providers will have 2 different pages.
 
 ### #1 This is an example of Notifications that refugee would see:
 
-<img width="216" alt="image" src="https://user-images.githubusercontent.com/100800424/156924654-407091fc-8915-4b02-96cb-8c7db8271c17.png">
+<img width="243" alt="image" src="https://user-images.githubusercontent.com/100800424/157538409-074876e0-ba6a-4d72-9d04-22924dca2ae5.png">
 
 After clicking on the selected offer then it goes to the offer page:
 
