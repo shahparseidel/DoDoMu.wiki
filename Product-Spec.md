@@ -96,7 +96,7 @@ Refugees and help providers will have 2 different pages.
 
 After clicking on the selected offer then it goes to the offer page:
 
-<img width="244" alt="image" src="https://user-images.githubusercontent.com/100800424/157539162-149f3857-b97a-46a0-aa55-60d620297fba.png">
+<img width="243" alt="image" src="https://user-images.githubusercontent.com/100800424/157539410-d13240aa-a6fa-4584-9d66-f8124b69d3b9.png">
 
 here are some examples:
 -----------------
