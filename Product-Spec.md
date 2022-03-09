@@ -175,9 +175,10 @@ Content is not final!
 
 Here is the page that help provider defines which help / services can provide and also refugees will look for the helps and services they need.
 
-_**The list should be selected individually as will be the main point of match making. --> need help from you guys what is the best way...**_  
+_**The list should be selected individually as will be the main point of match making.   
 
-Content is not final yet. 
+There are 12 categories of needs/offers. Each has a drop down list and user can search the word which is looking for as well.  
+If the request time is set to ASAP (0 - 3 hours) this will be listed under urgent needs later.
 
 Refugees and help providers will have 2 different headlines. 
 
@@ -189,27 +190,185 @@ Refugees and help providers will have 2 different headlines.
 
 <img width="216" alt="image" src="https://user-images.githubusercontent.com/100800424/157443973-9fe180f5-952f-436c-8f60-083321c84c26.png">
 
-* Place to stay
-* Child Care, baby stuff, toys
-* Therapist
-* Food (warm food, grocery)
-* Financial help $
-* Advice about neighborhood
-* Medical help (doctor, medicine)
-* Transport
-* Borrow Car / Bike
-* Clothing
-* Sport
-* Child activities
-* Job
-* Friend 
-* Legal advices
-* Pet , vet, pet food
+**Baby**
+* Baby bed
+* Baby cloths
+* Baby Diaper
+* Baby Milk Formula
+* Baby Stroller
+* Baby Toys
 * Babysitter
-* Group Support – Emotional support
+* Child activities
+* Child Care, baby stuff, toys
+
+
+**Kids**
+* Bed
+* blanket
+* book
+* painting set
+* playground
+* Toys
+* School book
+* school teacher
+* Cloths_kid_Boy
+* Cloths_kid_Girl
+
+
+**Clothing**
+* Belt_Female
+* Belt_Male
+* Cloths_adult_ Female
+* Cloths_adult_Male
+* Cloths_kid_Boy
+* Cloths_kid_Girl
+* Cloths_Teenage_Boy
+* Cloths_Teenage_Girl
+* Cloths_winter
+* Shoes_Female
+* Shoes_Kids_Boy
+* Shoes_Kids_Girl
+* Shoes_Male
+* Shoes_Teenager_Boy
+* Shoes_Teenager_Girl
+* Socks Adult
+* Socks Kids
+* Socks teenager
+* Sport outfit Female
+* Sport outfit Male
+* Underwear_adult_Female
+* Underwear_adult_Male
+* Underwear_Kid_Boy
+* Underwear_Kid_Girl
+* Underwear_teebage_Girl
+* Underwear_teenage_Boy
+
+
+**Medical**
+* Dentist
+* Doctor
+* Medical help (doctor, medicine)
+* Medicine
+* Pain killer
+* Pet , vet, pet food
+* Pharmacy
+* phycologist
+* Therapist
+* Vet
+
+
+**Personal Care**
+* body lotion
+* Contact lens
+* Contact lens fluid
+* deodorant
+* hair accessories
+* hair brush
+* Haircut
+* Menstrual pad
+* Shampoo - body gel
+* Shampoo - Hair
+* Shaving set - Female
+* shaving set - Male
+* Soap
+* sunscreen
+* sunglass
+* Tampon
+* toilet paper
+* Toothbrush
+* Toothpaste
+* Hair color set
+* Nail care
+* Mask
+
+
+**Food**
+* Bread
+* Coffee
+* cutleries
+* Food - long lasting
+* Food Warm - Breakfast
+* Food Warm - Dinner
+* Food Warm - Lunch
+* Milk
+* Tea
+* Cat Food
+* Dog food
+
+
+**Home stuff**
+* Accommodation
+* air mattress
+* Bed sheet
+* Blanket
+* cooking pots
+* dining dishes
+* dishwasher tablet
+* kitchen wear
+* microwave
+* pillow
+* Room
+* toilet paper
+* Towels
+* washing powder
+* water glasses
+* Bottle opener
+* Cutting knife
+* Cutting board
+
+
+**Transport**
+* Borrow Car / Bike
+* Transport
+* Lift Car
+
+
+**Entertainment**
+* Books novel - English
+* Books novel - Russian
+* Books novel - Ukrainian
 * Church location
+* Puzzle
 
 
+**Tools**
+* headset
+* internet access
+* Laptop
+* Laptop charger
+* Mobile phone
+* Mobile phone charger
+* Sim card - Phone
+
+
+**Assistance**
+* Advice about neighborhood
+* Financial help $
+* Friend
+* Group Support – Emotional support
+* gym pass
+* Help with job application
+* Job
+* laundry service
+* Legal advices
+* Massage and wellness
+* nail studio
+* Religion center
+* Translation to Russian
+* Translation to Ukrainian
+
+
+**Pets**
+* Food
+* Vet
+* Toys
+
+
+**Others**
+* backpack
+* umbrella
+* handbag
+* tool box
 
 ***
 > # 007_Usefull Links
