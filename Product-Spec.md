@@ -375,7 +375,7 @@ Content is not final yet!
 
 This page shows the user profile details. 
 
-<img width="215" alt="image" src="https://user-images.githubusercontent.com/100800424/156900956-1d5eb4a6-9be1-4674-aa0a-e31e6dd6a996.png">
+<img width="236" alt="image" src="https://user-images.githubusercontent.com/100800424/157716547-ff84438c-4096-41f9-982b-2bbdc38aeee9.png">
 
 * Name
 * Contact details
