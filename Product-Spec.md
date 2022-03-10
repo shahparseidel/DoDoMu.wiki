@@ -17,8 +17,7 @@ List:
 
 In the very first time of opening the App this is the first landing page which asks user to select the language. 
 
-<img width="217" alt="image" src="https://user-images.githubusercontent.com/100800424/156612742-712d91dd-b057-4a78-81a6-7bf63ec79472.png">
-
+<img width="201" alt="image" src="https://user-images.githubusercontent.com/100800424/157713361-fd1d8ebc-2bad-46d8-ad29-c57c0780e7f5.png">
 
 ***
 
@@ -71,7 +70,7 @@ There are 2 type of users.
 
 > # 003_Overal Look of the App
 
-<img width="216" alt="image" src="https://user-images.githubusercontent.com/100800424/156892606-7cc6e30a-68be-4cba-bddf-3685fa75b647.png">
+<img width="203" alt="image" src="https://user-images.githubusercontent.com/100800424/157713271-c263a0e6-d48d-444b-a144-d9943dc86565.png">
 
 
 ### ==> To have a quick feeling on how the app works please see the page: 008_Notifications
@@ -92,11 +91,11 @@ Refugees and help providers will have 2 different pages.
 
 ### #1 This is an example of Notifications that refugee would see:
 
-<img width="243" alt="image" src="https://user-images.githubusercontent.com/100800424/157538409-074876e0-ba6a-4d72-9d04-22924dca2ae5.png">
+<img width="253" alt="image" src="https://user-images.githubusercontent.com/100800424/157713574-b380b703-7d12-4f43-9c58-fc56c4991d45.png">
 
 After clicking on the selected offer then it goes to the offer page:
 
-<img width="243" alt="image" src="https://user-images.githubusercontent.com/100800424/157539410-d13240aa-a6fa-4584-9d66-f8124b69d3b9.png">
+<img width="253" alt="image" src="https://user-images.githubusercontent.com/100800424/157714220-dd7fd51c-ba04-43c5-85e2-f0dfb7eb36b5.png">
 
 here are some examples:
 -----------------
@@ -106,28 +105,22 @@ here are some examples:
 * There are 3 doctors who are ready to come and help you now.  ==> Check
 -----------------
 **Help Request:**
-* There are 2 help offers for blanket.  ==> Check
+* There are 2 help offers for home stuff- blanket.  ==> Check
    * 0.3 k away--> There is a help provider for blanket.
    * 1.9 k away--> There is a help provider for blanket.
-* There are 5 providers for kids toys.  ==> Check
+* There are 5 providers for kids - toys.  ==> Check
 * There is a social event by church nearby.  ==> Check
-* 20 new people are here to help with kids schooling.  ==> Check
+* 20 new people are here to help with kids - schooling.  ==> Check
 -----------------
-**Accommodation**
-* 20 new accommodation are available.  ==> Check
------------------
-**Usefule Links:**
-* New update are available.  ==> Check
 
 
 ### #2 This is an example of Notifications that a help provider would see:
 
-<img width="215" alt="image" src="https://user-images.githubusercontent.com/100800424/156924698-735b0396-6fee-4a43-973a-ee9b92904619.png">
+<img width="252" alt="image" src="https://user-images.githubusercontent.com/100800424/157714005-d752c89e-9b09-4e50-a11f-857d0b30d68e.png">
 
 After clicking on the selected relevant help request then it goes to the offer page:
 
-<img width="218" alt="image" src="https://user-images.githubusercontent.com/100800424/156851426-9aff1259-c861-4213-82f4-140c84be9487.png">
-
+<img width="253" alt="image" src="https://user-images.githubusercontent.com/100800424/157714085-42d93736-51ef-4e60-abce-7f60ce3c0891.png">
 
 here are some examples:
 -----------------
@@ -147,11 +140,6 @@ here are some examples:
 * There is help request for women Doctor.  ==> Check
 * There are 5 help requests for finding job.  ==> Check
 -----------------
-**Accommodation**
-* 50 new request for housing in your area.  ==> Check
------------------
-**Usefule Links:**
-* New update are available.  ==> Check
 
 
 Content is not final yet!
@@ -162,11 +150,11 @@ Content is not final yet!
 
 This page  shows an overview of all the open items. For the refugee shows if there are offer for her/his requests. She/he can view the offers also from here directly. Also there is possibility to cancel her/his old requests in case she doesn’t need them anymore.
 
-<img width="245" alt="image" src="https://user-images.githubusercontent.com/100800424/157678766-db4d7a9d-4da0-4527-b20c-443990e9e67c.png">
+<img width="252" alt="image" src="https://user-images.githubusercontent.com/100800424/157714476-d84e2c66-d603-496d-b435-fd47ca15b56c.png">
 
 For the Helper it shows if there are any requests for her offers. She/he can view the requests also from here directly. Also there is possibility to cancel her/his old offers in case she/he can’t provide that help anymore.
 
-<img width="247" alt="image" src="https://user-images.githubusercontent.com/100800424/157678858-b43b0765-d0cb-4292-a914-7e5d0b185062.png">
+<img width="254" alt="image" src="https://user-images.githubusercontent.com/100800424/157714550-11f095bd-4781-46a5-90b0-b124f216a5dd.png">
 
 
 ***
@@ -184,11 +172,11 @@ Refugees and help providers will have 2 different headlines.
 
 #1 I need is for Refugees.
 
-<img width="217" alt="image" src="https://user-images.githubusercontent.com/100800424/157443507-fc51bf06-e839-4385-9b4e-e7f1c654c3aa.png">
+<img width="236" alt="image" src="https://user-images.githubusercontent.com/100800424/157715068-b3c00f59-e627-4aea-811c-23287534bf0e.png">
 
 #2 I can provide is for help providers.  
 
-<img width="216" alt="image" src="https://user-images.githubusercontent.com/100800424/157443973-9fe180f5-952f-436c-8f60-083321c84c26.png">
+<img width="235" alt="image" src="https://user-images.githubusercontent.com/100800424/157715161-0eca64f8-2565-4ec6-80d4-c54d1438db7b.png">
 
 **Baby**
 * Baby bed
@@ -375,7 +363,7 @@ Refugees and help providers will have 2 different headlines.
 
 As there are many governmental organizations and NGOs who are working to provide help to refugees here we will share link to their websites to also have all of them consolidated in one place. 
 
-<img width="217" alt="image" src="https://user-images.githubusercontent.com/100800424/156900915-47263a16-bd76-419a-bcd7-b8b57e73c7d2.png">
+<img width="235" alt="image" src="https://user-images.githubusercontent.com/100800424/157715276-6d6df41e-d5df-4216-ba47-8c0a672afd04.png">
 
 Content is not final yet!
 
