@@ -162,11 +162,12 @@ Content is not final yet!
 
 This page  shows an overview of all the open items. For the refugee shows if there are offer for her/his requests. She/he can view the offers also from here directly. Also there is possibility to cancel her/his old requests in case she doesn’t need them anymore.
 
-<img width="215" alt="image" src="https://user-images.githubusercontent.com/100800424/156900949-689c5f74-7398-40a9-a70b-e9b5c0ffad4f.png">
+<img width="196" alt="image" src="https://user-images.githubusercontent.com/100800424/157673829-adc3845c-0560-450c-841e-b0e62ecce0dd.png">
 
 For the Helper it shows if there are any requests for her offers. She/he can view the requests also from here directly. Also there is possibility to cancel her/his old offers in case she/he can’t provide that help anymore.
 
-<img width="217" alt="image" src="https://user-images.githubusercontent.com/100800424/156924800-aef2a748-e2f5-4bec-8ffb-70f4fe5a1fe8.png">
+<img width="196" alt="image" src="https://user-images.githubusercontent.com/100800424/157673880-e634ed78-3545-4d7f-9d76-8545c14de302.png">
+
 
 ***
 > # 006_Help Request / Help Provider:
