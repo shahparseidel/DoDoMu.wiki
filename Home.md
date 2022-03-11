@@ -4,12 +4,7 @@ DoDoMu is a Mobile Application which helps refugees with intermediate helps and 
 
 ### Name of the App is DoDoMu:
 
-<img width="158" alt="image" src="https://user-images.githubusercontent.com/100800424/157856227-3c5ac912-2098-48a1-ab0c-342a1bfa2e0a.png">
-
-Or
-
-<img width="163" alt="image" src="https://user-images.githubusercontent.com/100800424/157856457-7e5e4d4e-3c6a-4936-9ed5-b4329919bace.png">
-
+<img width="170" alt="image" src="https://user-images.githubusercontent.com/100800424/157864916-3b41a4d9-250d-462f-818f-5c29d869cb6f.png">
 
 
 ### ==> To have a quick feeling on how the app works please see the page: [Product Specification](https://github.com/shahparseidel/DoDoMu/wiki/Product-Spec)
