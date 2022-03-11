@@ -17,14 +17,14 @@ List:
 
 In the very first time of opening the App this is the first landing page which asks user to select the language. 
 
-<img width="201" alt="image" src="https://user-images.githubusercontent.com/100800424/157713361-fd1d8ebc-2bad-46d8-ad29-c57c0780e7f5.png">
+<img width="246" alt="image" src="https://user-images.githubusercontent.com/100800424/157864526-7a26530f-bacf-485e-a72e-1302822910d5.png">
 
 ***
 
 
 > # 002_Login Page. 
 
-<img width="215" alt="image" src="https://user-images.githubusercontent.com/100800424/156613087-16e1957e-63ea-4220-bbb9-f5e8a8740492.png">
+<img width="244" alt="image" src="https://user-images.githubusercontent.com/100800424/157864678-077a7201-6887-43d0-9f88-b2201740bd7e.png">
 
 There are 2 type of users.
 
