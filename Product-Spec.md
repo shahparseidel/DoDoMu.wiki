@@ -31,10 +31,10 @@ There are 2 type of users.
 ### #1: Refugee from Ukrain who is looking for help: 
 *** Contents are not final
 
-<img width="179" alt="image" src="https://user-images.githubusercontent.com/100800424/156614033-164ac019-0319-42c9-8e67-87b3679aec11.png">
+<img width="203" alt="image" src="https://user-images.githubusercontent.com/100800424/157876727-6c661cac-686d-40be-8aba-8a92de4d1571.png">
 
 * Full Name
-* Login by ( ??? telegram, Instagram, Facebook, tiktok, email) ==> not finalized yet
+* Login by (telegram, Viber, whatsapp, Instagram, Facebook, tiktok, email) ==> not finalized yet
 * Mobile number
 * Do you have family member with you?
   * Yes
@@ -49,11 +49,11 @@ There are 2 type of users.
 ### #2: The help provider is a Person or Organization in safe country (Poland, Romania, Moldova, Germany, ...) who is willing to help:
 *** Contents are not final
 
-<img width="179" alt="image" src="https://user-images.githubusercontent.com/100800424/156614303-47f3bf32-af59-4f4c-b1b8-dbf5e01f38b8.png">
+<img width="203" alt="image" src="https://user-images.githubusercontent.com/100800424/157876779-6cef5794-ee17-44fb-b7c4-709b63be9750.png">
 
 * Full Name
 * Name of company or organization
-* Login by ( ??? telegram, Instagram, Facebook, tiktok, email) ==> not finalized yet
+* Login by ( telegram, Viber, whatsapp, Instagram, Facebook, tiktok, email) ==> not finalized yet
 * Mobile number
 * Which sort of service you are willing to provide?  List to choose
 * Do you like to invite your friends to join? fill a form for contact and send invite
