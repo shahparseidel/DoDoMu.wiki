@@ -70,8 +70,7 @@ There are 2 type of users.
 
 > # 003_Overal Look of the App
 
-<img width="203" alt="image" src="https://user-images.githubusercontent.com/100800424/157713271-c263a0e6-d48d-444b-a144-d9943dc86565.png">
-
+<img width="215" alt="image" src="https://user-images.githubusercontent.com/100800424/157865151-ccd8f17c-2be5-41be-b273-22a59cfacf9c.png">
 
 ### ==> To have a quick feeling on how the app works please see the page: 008_Notifications
 
